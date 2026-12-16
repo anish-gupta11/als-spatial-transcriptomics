@@ -1,5 +1,11 @@
 # Molecular signatures of ALS in the mouse spinal cord
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-174B69?style=flat-square&logo=scikitlearn&logoColor=F9AB41)](https://scikit-learn.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-006D77?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
+[![GEO dataset GSE120374](https://img.shields.io/badge/GEO-GSE120374-087F78?style=flat-square&labelColor=25364B)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120374)
+[![Source paper in Science, 2019](https://img.shields.io/badge/Science-2019-A93245?style=flat-square&labelColor=25364B)](https://doi.org/10.1126/science.aav9776)
+
 **Anish Gupta** · MSc Research Dissertation · University of Surrey
 
 [Classification](#classification) · [Gene expression](#regional-gene-expression) · [Histology](#histology) · [Run the analysis](#run-the-analysis) · [All figures](results/figures)
