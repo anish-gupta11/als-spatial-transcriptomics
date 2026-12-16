@@ -1,0 +1,10 @@
+subset,model,accuracy,f1,roc_auc
+all_spots,LogisticRegression,0.788,0.805,0.879
+all_spots,RandomForest,0.8,0.81,0.895
+all_spots,SVM_RBF,0.808,0.83,0.897
+grey_matter,LogisticRegression,0.794,0.81,0.885
+grey_matter,RandomForest,0.805,0.816,0.898
+grey_matter,SVM_RBF,0.819,0.841,0.906
+white_matter,LogisticRegression,0.792,0.809,0.883
+white_matter,RandomForest,0.8,0.811,0.898
+white_matter,SVM_RBF,0.816,0.837,0.905

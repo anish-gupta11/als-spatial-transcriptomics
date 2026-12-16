@@ -1,0 +1,12 @@
+data/
+results/models/
+*.joblib
+*.npy
+*.npz
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+*.docx
+*.pdf
